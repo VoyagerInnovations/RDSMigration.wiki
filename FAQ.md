@@ -4,4 +4,4 @@
 
 2. Are views supported?
 
-    No. MySQL views will not be migrated. This will have to be migrated manually using the following [[procedure|views_migration]].
+   Yes
